@@ -1,0 +1,2445 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[絶景マップ]リスボンのフォトスポット in Portugal</title>
+<meta name="description" content="リスボンの人気フォトスポットを地図でわかりやすく紹介。歴史ある街並みや撮影ポイントを写真付きでチェックできます。観光や撮影旅行のプラン作りに便利です。">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:type" content="website">
+<meta property="og:title" content="[絶景マップ]リスボンのフォトスポット in Portugal">
+<meta property="og:description" content="リスボンの人気フォトスポットを地図でわかりやすく紹介。歴史ある街並みや撮影ポイントを写真付きでチェックできます。観光や撮影旅行のプラン作りに便利です。">
+<!-- 公開 URL が決まったら og:image を https:// から始まる URL に直し、og:url と canonical を足す -->
+<meta property="og:image" content="assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icons/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap">
+<!-- 順番に意味がある。maplibre-gl.css を最後にしないとマーカーの位置がずれる -->
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/map.css">
+<link rel="stylesheet" href="assets/vendor/swiper-11.2.10/swiper-bundle.min.css">
+<link rel="stylesheet" href="assets/vendor/glightbox-3.3.1/glightbox.min.css">
+<link rel="stylesheet" href="assets/vendor/maplibre-gl-3.6.2/maplibre-gl.css">
+</head>
+<body>
+<div id="search-bar-container">
+        <button id="search-back-btn" style="display:none;"><img
+                src="assets/icons/chevron_left_24.svg" alt="検索" width="24" height="24"
+                style="vertical-align:middle;"></button>
+        <input id="search-input" type="text" placeholder="マップを検索する">
+        <button id="search-btn"><img src="assets/icons/search_24.svg" alt="検索" width="24"
+                height="24" style="vertical-align:middle;"></button>
+        <div id="search-suggest"></div>
+    </div>
+    <div id="search-results-list" style="display:none;"></div>
+    <div id="map"></div>
+    <!-- Model Routes List Modal -->
+    <div id="model-routes-modal" class="model-routes-modal">
+        <button id="model-routes-close-btn" class="close-btn">×</button>
+        <div class="model-routes-modal-content">
+            <div class="model-routes-header">
+                <h3>モデルルート一覧</h3>
+            </div>
+            <ul id="model-routes-grid" class="model-routes-grid">
+                                                            <li class="model-route-item" data-route-key="route_1751189707776" style="border-left: 6px solid #79b8fb">
+                                                            <img class="model-route-featured-image" src="assets/img/full/P1002647.webp" alt="" style="border-radius: 6px; object-fit: cover;">
+                                                        <div>
+                                <h4 class="model-route-name">オレンジの屋根と坂の街を歩く - リスボン絶景探訪</h4>
+                                <p class="model-route-spots">10 スポット</p>
+                                                                    <p class="model-route-description">「七つの丘の都」リスボンの魅力を凝縮したルートです。名物のケーブルカーが走る石畳の坂道から、オレンジ色の屋根とテージョ川を一望できる展望台（ミアドゥーロ）まで、必見のフォトスポットを巡ります。</p>
+                                                            </div>
+                        </li>
+                                                </ul>
+            <!-- Model Route Detail View -->
+                                                <div id="model-route-detail-view-route_1751189707776" class="model-route-detail-view" style="display: none;">
+                        <div class="model-route-detail">
+                            <div class="route-info" style="border-left: 6px solid #79b8fb">
+                                                                    <div class="model-route-featured-image" style="width:88px; height:64px;">
+                                        <img src="assets/img/full/P1002647.webp" alt="" style="width:88px; height: 100%; object-fit: cover; border-radius: 6px;">
+                                    </div>
+                                                                <div class="route-detail-info">
+                                    <h4 class="route-title">オレンジの屋根と坂の街を歩く - リスボン絶景探訪</h4>
+                                                                            <p class="model-route-description">「七つの丘の都」リスボンの魅力を凝縮したルートです。名物のケーブルカーが走る石畳の坂道から、オレンジ色の屋根とテージョ川を一望できる展望台（ミアドゥーロ）まで、必見のフォトスポットを巡ります。</p>
+                                                                    </div>
+                            </div>
+                            <div class="route-spots-list">
+                                <h5>スポット一覧</h5>
+                                <ol class="model-route-spots-list">
+                                                                                                                                                                                                                    <li class="model-route-spot-item" data-spot-id="spot_685eb253830e9">
+                                                    <a href="?spot_id=spot_685eb253830e9" class="model-route-spot-link" data-spot-id="spot_685eb253830e9">
+                                                        <div class="spot-thumbnail">
+                                                                                                                            <img src="assets/img/thumb/P1000757.webp" alt="エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)">
+                                                                                                                    </div>
+                                                        <div class="spot-info">
+                                                            <h6 class="spot-title">エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)</h6>
+                                                            <div class="spot-category">展望台</div>
+                                                        </div>
+                                                    </a>
+                                                </li>
+                                                                                                                                                                                                                            <li class="model-route-spot-item" data-spot-id="spot_685e445bd70b4">
+                                                    <a href="?spot_id=spot_685e445bd70b4" class="model-route-spot-link" data-spot-id="spot_685e445bd70b4">
+                                                        <div class="spot-thumbnail">
+                                                                                                                            <img src="assets/img/thumb/P1013696.webp" alt="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara ) ">
+                                                                                                                    </div>
+                                                        <div class="spot-info">
+                                                            <h6 class="spot-title">サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara ) </h6>
+                                                            <div class="spot-category">展望台</div>
+                                                        </div>
+                                                    </a>
+                                                </li>
+                                                                                                                                                                                                                            <li class="model-route-spot-item" data-spot-id="spot_6862501dd1b69">
+                                                    <a href="?spot_id=spot_6862501dd1b69" class="model-route-spot-link" data-spot-id="spot_6862501dd1b69">
+                                                        <div class="spot-thumbnail">
+                                                                                                                            <img src="assets/img/thumb/P1002506.webp" alt="ビカのケーブルカーが走る坂道 (Rua da Bica de Duarte Belo)">
+                                                                                                                    </div>
+                                                        <div class="spot-info">
+                                                            <h6 class="spot-title">ビカのケーブルカーが走る坂道 (Rua da Bica de Duarte Belo)</h6>
+                                                            <div class="spot-category">名所</div>
+                                                        </div>
+                                                    </a>
+                                                </li>
+                                                                                                                                                                                                                            <li class="model-route-spot-item" data-spot-id="spot_686296518c89b">
+                                                    <a href="?spot_id=spot_686296518c89b" class="model-route-spot-link" data-spot-id="spot_686296518c89b">
+                                                        <div class="spot-thumbnail">
+                                                                                                                            <img src="assets/img/thumb/P1003633.webp" alt="サンタ・カタリーナ展望台 / アダマストール (Jardim do Alto de Santa Catarina / Adamastor)">
+                                                                                                                    </div>
+                                                        <div class="spot-info">
+                                                            <h6 class="spot-title">サンタ・カタリーナ展望台 / アダマストール (Jardim do Alto de Santa Catarina / Adamastor)</h6>
+                                                            <div class="spot-category">展望台</div>
+                                                        </div>
+                                                    </a>
+                                                </li>
+                                                                                                                                                                                                                            <li class="model-route-spot-item" data-spot-id="spot_686254fce4956">
+                                                    <a href="?spot_id=spot_686254fce4956" class="model-route-spot-link" data-spot-id="spot_686254fce4956">
+                                                        <div class="spot-thumbnail">
+                                                                                                                            <img src="assets/img/thumb/P1001221.webp" alt="カイス・ド・ソドレ (Cais do Sodré)">
+                                                                                                                    </div>
+                                                        <div class="spot-info">
+                                                            <h6 class="spot-title">カイス・ド・ソドレ (Cais do Sodré)</h6>
+                                                            <div class="spot-category">名所</div>
+                                                        </div>
+                                                    </a>
+                                                </li>
+                                                                                                                                                                                                                            <li class="model-route-spot-item" data-spot-id="spot_686258b3a9bc9">
+                                                    <a href="?spot_id=spot_686258b3a9bc9" class="model-route-spot-link" data-spot-id="spot_686258b3a9bc9">
+                                                        <div class="spot-thumbnail">
+                                                                                                                            <img src="assets/img/thumb/P1011985.webp" alt="コメルシオ広場 (Praça do Comércio)">
+                                                                                                                    </div>
+                                                        <div class="spot-info">
+                                                            <h6 class="spot-title">コメルシオ広場 (Praça do Comércio)</h6>
+                                                            <div class="spot-category">名所</div>
+                                                        </div>
+                                                    </a>
+                                                </li>
+                                                                                                                                                                                                                            <li class="model-route-spot-item" data-spot-id="spot_685f8d0b32de7">
+                                                    <a href="?spot_id=spot_685f8d0b32de7" class="model-route-spot-link" data-spot-id="spot_685f8d0b32de7">
+                                                        <div class="spot-thumbnail">
+                                                                                                                            <img src="assets/img/thumb/P1002048.webp" alt="サンタ・ルジア展望台 (Miradouro de Santa Luzia)">
+                                                                                                                    </div>
+                                                        <div class="spot-info">
+                                                            <h6 class="spot-title">サンタ・ルジア展望台 (Miradouro de Santa Luzia)</h6>
+                                                            <div class="spot-category">展望台</div>
+                                                        </div>
+                                                    </a>
+                                                </li>
+                                                                                                                                                                                                                            <li class="model-route-spot-item" data-spot-id="spot_685f8a41bda12">
+                                                    <a href="?spot_id=spot_685f8a41bda12" class="model-route-spot-link" data-spot-id="spot_685f8a41bda12">
+                                                        <div class="spot-thumbnail">
+                                                                                                                            <img src="assets/img/thumb/P1002545.webp" alt="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)">
+                                                                                                                    </div>
+                                                        <div class="spot-info">
+                                                            <h6 class="spot-title">ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)</h6>
+                                                            <div class="spot-category">展望台</div>
+                                                        </div>
+                                                    </a>
+                                                </li>
+                                                                                                                                                                                                                            <li class="model-route-spot-item" data-spot-id="spot_685eaf1243683">
+                                                    <a href="?spot_id=spot_685eaf1243683" class="model-route-spot-link" data-spot-id="spot_685eaf1243683">
+                                                        <div class="spot-thumbnail">
+                                                                                                                            <img src="assets/img/thumb/P1001509.webp" alt="グラッサ庭園 ( Jardim da Graça )">
+                                                                                                                    </div>
+                                                        <div class="spot-info">
+                                                            <h6 class="spot-title">グラッサ庭園 ( Jardim da Graça )</h6>
+                                                            <div class="spot-category">展望台</div>
+                                                        </div>
+                                                    </a>
+                                                </li>
+                                                                                                                                                                                                                            <li class="model-route-spot-item" data-spot-id="spot_685eb1ddaa65b">
+                                                    <a href="?spot_id=spot_685eb1ddaa65b" class="model-route-spot-link" data-spot-id="spot_685eb1ddaa65b">
+                                                        <div class="spot-thumbnail">
+                                                                                                                            <img src="assets/img/thumb/P1011255.webp" alt="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )">
+                                                                                                                    </div>
+                                                        <div class="spot-info">
+                                                            <h6 class="spot-title">セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )</h6>
+                                                            <div class="spot-category">展望台</div>
+                                                        </div>
+                                                    </a>
+                                                </li>
+                                                                                                                                                        </ol>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+    </div>
+    <!-- Spot List Modal -->
+    <div id="spot-list-modal" class="spot-list-modal">
+        <button id="spot-list-close-btn" class="close-btn">×</button>
+        <div class="spot-list-modal-content">
+            <div class="spot-list-header">
+                <h3>スポット一覧</h3>
+            </div>
+            <ul id="spot-list-grid" class="spot-list-grid">
+                                    <li class="spot-list-item" data-spot-id="spot_685e445bd70b4">
+                        <a href="?spot_id=spot_685e445bd70b4"
+                            class="spot-list-link"
+                            data-spot-id="spot_685e445bd70b4"
+                            aria-label="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara ) ">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1013696.webp" alt="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara ) ">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara ) </h4>
+                                <p class="spot-list-description">丘の上からリスボンの絶景を独り占めする、街の特等席 リスボンで最も有名でロマンチックな展望台の一つ。バイロ・アルト地区の丘の上にあり、目の前にはサン・ジョルジェ城やバイシャ地区のオレンジ色の屋根が広がる、まさに「絵葉書のような」景色が楽しめます。 展望台は美しい庭園になっており、ベンチに座ってゆっくりと景色を眺めたり、カフェで時間を過</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_685eaf1243683">
+                        <a href="?spot_id=spot_685eaf1243683"
+                            class="spot-list-link"
+                            data-spot-id="spot_685eaf1243683"
+                            aria-label="グラッサ庭園 ( Jardim da Graça )">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1001509.webp" alt="グラッサ庭園 ( Jardim da Graça )">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">グラッサ庭園 ( Jardim da Graça )</h4>
+                                <p class="spot-list-description">松の木陰でくつろぐ、地元に愛される展望テラス リスボンのグラッサ地区、歴史あるグラッサ教会の隣に広がる展望台です。正式名称はポルトガルの女性詩人にちなんで「ソフィア・デ・メロ・ブレイナー・アンデルセン展望台」と呼ばれています。 ここの魅力は、なんといっても大きな松の木が作る心地よい木陰と、オープンエアのカフェ。観光客だけでなくリスボン</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_685eb09782fa1">
+                        <a href="?spot_id=spot_685eb09782fa1"
+                            class="spot-list-link"
+                            data-spot-id="spot_685eb09782fa1"
+                            aria-label="モンテ・アグード展望台 ( Miradouro do Monte Agudo )">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1001468.webp" alt="モンテ・アグード展望台 ( Miradouro do Monte Agudo )">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">モンテ・アグード展望台 ( Miradouro do Monte Agudo )</h4>
+                                <p class="spot-list-description">観光客の喧騒を離れた、知る人ぞ知る絶景スポット ツーリストが集まる中心部から少し離れた、ペーニャ・デ・フランサ地区にある穴場的な展望台。そのため、他の有名な展望台に比べて人が少なく、リスボンの街を静かに、そして広々と見渡せるのが最大の魅力です。 目の前には、整然と区画されたアヴェニーダ・ノヴァス地区の街並みが広がり、遠くにはサン・ジョ</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_685eb1ddaa65b">
+                        <a href="?spot_id=spot_685eb1ddaa65b"
+                            class="spot-list-link"
+                            data-spot-id="spot_685eb1ddaa65b"
+                            aria-label="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1011255.webp" alt="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )</h4>
+                                <p class="spot-list-description">リスボンの空に一番近い、街を見下ろす絶景の頂 リスボンで最も高い丘の上に位置する、まさに「天空の展望台」。遮るものが何もない270度のパノラマは圧巻の一言で、眼下にはサン・ジョルジェ城、足元から広がる旧市街の赤い屋根、そして雄大なテージョ川まで、リスボンのすべてを一望できます。 他の展望台よりも観光客が少なく、落ち着いた雰囲気の中でゆっく</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_685eb253830e9">
+                        <a href="?spot_id=spot_685eb253830e9"
+                            class="spot-list-link"
+                            data-spot-id="spot_685eb253830e9"
+                            aria-label="エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1000757.webp" alt="エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)</h4>
+                                <p class="spot-list-description">幾何学模様の庭園が導く、壮大な都市景観 リスボンの中心部、リベルダーデ大通りの北端に広がるエドゥアルド7世公園。その最上部にあるこの展望台からは、他の丘の上の展望台とはまったく異なるユニークな景色が楽しめます。 目の前に広がるのは、美しく刈り込まれた生垣が作り出す壮大な幾何学模様の庭園。その先にはポンバル侯爵広場、リベルダーデ大通り、?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_685eb36786e7c">
+                        <a href="?spot_id=spot_685eb36786e7c"
+                            class="spot-list-link"
+                            data-spot-id="spot_685eb36786e7c"
+                            aria-label="ペーニャ・デ・フランサ展望台 ( Miradouro da Penha de França )">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1001444.webp" alt="ペーニャ・デ・フランサ展望台 ( Miradouro da Penha de França )">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">ペーニャ・デ・フランサ展望台 ( Miradouro da Penha de França )</h4>
+                                <p class="spot-list-description">地元民に愛される、静かな丘の上のパノラマテラス 観光客で賑わう中心部から少し離れたペーニャ・デ・フランサ地区の丘の上、同名の教会の前庭にある展望台です。そのため、リスボンに数ある展望台の中でも特に落ち着いており、ゆったりとした時間が流れています。 目の前にはリスボン東部から南部にかけての広大な景色が広がり、テージョ川の雄大な流れや対岸</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_685f8a41bda12">
+                        <a href="?spot_id=spot_685f8a41bda12"
+                            class="spot-list-link"
+                            data-spot-id="spot_685f8a41bda12"
+                            aria-label="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1002545.webp" alt="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)</h4>
+                                <p class="spot-list-description">太陽の光が降り注ぐ、アルファマ地区の絶景バルコニー 「太陽の扉」という名を持つ、リスボンで最も明るく活気に満ちた展望台の一つ。歴史的なアルファマ地区の中心に位置し、目の前にはオレンジ色の屋根と白い壁の家々が迷路のように広がり、その先には雄大なテージョ川がきらめいています。 展望台のすぐ横を名物のトラム28番が走り抜け、オープンエアのカフ?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_685f8d0b32de7">
+                        <a href="?spot_id=spot_685f8d0b32de7"
+                            class="spot-list-link"
+                            data-spot-id="spot_685f8d0b32de7"
+                            aria-label="サンタ・ルジア展望台 (Miradouro de Santa Luzia)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1002048.webp" alt="サンタ・ルジア展望台 (Miradouro de Santa Luzia)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">サンタ・ルジア展望台 (Miradouro de Santa Luzia)</h4>
+                                <p class="spot-list-description">アズレージョと花々に彩られた、アルファマで最も優雅なテラス すぐ隣のポルタス・ド・ソル展望台の活気とは対照的に、ここはロマンチックで落ち着いた雰囲気に包まれています。パーゴラ（藤棚）を覆う紫色のブーゲンビリアの花と、壁面を飾る美しいアズレージョ（装飾タイル）が、まるで絵画の額縁のようにアルファマの景色を彩ります。 木陰のベンチに座って</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_686296518c89b">
+                        <a href="?spot_id=spot_686296518c89b"
+                            class="spot-list-link"
+                            data-spot-id="spot_686296518c89b"
+                            aria-label="サンタ・カタリーナ展望台 / アダマストール (Jardim do Alto de Santa Catarina / Adamastor)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1003633.webp" alt="サンタ・カタリーナ展望台 / アダマストール (Jardim do Alto de Santa Catarina / Adamastor)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">サンタ・カタリーナ展望台 / アダマストール (Jardim do Alto de Santa Catarina / Adamastor)</h4>
+                                <p class="spot-list-description">地元では、展望台に立つ海の巨人の像の名から「アダマストール」の愛称で親しまれている場所。ここは、観光客だけでなくリスボンの若者やアーティストが集い、自由な空気が流れる人気のサンセットスポットです。 キオスクで買ったビールを片手に芝生に座り、ストリートミュージシャンの演奏に耳を傾けながら、テージョ川に沈む夕日を待つ。そんなリスボンらし?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_685eb2e830dd2">
+                        <a href="?spot_id=spot_685eb2e830dd2"
+                            class="spot-list-link"
+                            data-spot-id="spot_685eb2e830dd2"
+                            aria-label="プラゼーレス墓地 ( Cemitério dos Prazeres )">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1000975.webp" alt="プラゼーレス墓地 ( Cemitério dos Prazeres )">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">プラゼーレス墓地 ( Cemitério dos Prazeres )</h4>
+                                <p class="spot-list-description">生者の喧騒から離れた、静寂の「死者の都」 リスボン西部、観光客に人気のトラム28番の終着点にある、ポルトガルで最も美しく、壮大な墓地の一つ。「Prazeres」は「喜び」を意味しますが、ここは静寂と芸術性に満ちた空間です。 まるで一つの都市のように、大理石で作られた豪華な霊廟（マウソレウム）が整然と並ぶ様は圧巻。多くのポルトガルの著名人や芸術家が?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_685eb7cebda16">
+                        <a href="?spot_id=spot_685eb7cebda16"
+                            class="spot-list-link"
+                            data-spot-id="spot_685eb7cebda16"
+                            aria-label="ドーカ・ド・ポソ・ド・ビスポ (Doca do Poço do Bispo)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1001710.webp" alt="ドーカ・ド・ポソ・ド・ビスポ (Doca do Poço do Bispo)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">ドーカ・ド・ポソ・ド・ビスポ (Doca do Poço do Bispo)</h4>
+                                <p class="spot-list-description">リスボン東部、マルヴィラ地区に位置する現役の商業港と、使われなくなった倉庫群が混在するエリア。かつての工業地帯が、今やストリートアートやクリエイティブな空間が生まれる、リスボンで最もクールな場所の一つへと変貌を遂げています。 観光地化されていない「ありのまま」のリスボンの姿がここにあります。巨大なクレーン、錆びれた線路、そして壁一面?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_685ebc98101b7">
+                        <a href="?spot_id=spot_685ebc98101b7"
+                            class="spot-list-link"
+                            data-spot-id="spot_685ebc98101b7"
+                            aria-label="カミーニョ・ダ・アグア (Caminho da Água)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1011415.webp" alt="カミーニョ・ダ・アグア (Caminho da Água)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">カミーニョ・ダ・アグア (Caminho da Água)</h4>
+                                <p class="spot-list-description">未来的な公園を流れる、遊び心あふれる水の道 リスボン東部の再開発地区「パルケ・ダス・ナソンイス（万博跡地）」にある、ユニークな親水空間。「水の道」という名前の通り、様々な仕掛けが施された噴水や水路が長く続いています。 1998年のリスボン万博のために作られたこの場所は、特に夏場になると、水しぶきを上げて噴き出す「火山」の周りで遊ぶ子供たち?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_685ebd356d0cc">
+                        <a href="?spot_id=spot_685ebd356d0cc"
+                            class="spot-list-link"
+                            data-spot-id="spot_685ebd356d0cc"
+                            aria-label="4月25日橋 ( Ponte 25 de Abril )">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1001969.webp" alt="4月25日橋 ( Ponte 25 de Abril )">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">4月25日橋 ( Ponte 25 de Abril )</h4>
+                                <p class="spot-list-description">テージョ川を跨ぐ、リスボンの雄大な赤いアイコン リスボンのスカイラインを定義づける、巨大で美しい赤い吊り橋。サンフランシスコのゴールデンゲートブリッジを彷彿とさせるその姿から「姉妹橋」とも呼ばれ、リスボンを訪れる誰もが目にする街の象徴です。 全長約2.3km、上段は高速道路、下段は鉄道が走る二層構造になっており、そのダイナミックな姿は見る場?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_68624c886dd82">
+                        <a href="?spot_id=spot_68624c886dd82"
+                            class="spot-list-link"
+                            data-spot-id="spot_68624c886dd82"
+                            aria-label="Miradouro sob a Ponte 25 de Abril">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1001991.webp" alt="Miradouro sob a Ponte 25 de Abril">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">Miradouro sob a Ponte 25 de Abril</h4>
+                                <p class="spot-list-description">ここは特定の展望台ではなく、リスボンの象徴である4月25日橋の巨大な橋脚の真下に広がる、川沿いのエリア一帯を指す絶景ポイントです。頭上をひっきりなしに車が走り抜ける音、見上げれば空を覆い尽くす鉄骨の森。橋の圧倒的なスケールと力強さを、五感すべてで感じることができます。 周辺にはヨットが停泊するマリーナ「ドーカ・デ・サント・アマロ」があり?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_685efb931431b">
+                        <a href="?spot_id=spot_685efb931431b"
+                            class="spot-list-link"
+                            data-spot-id="spot_685efb931431b"
+                            aria-label="カルサーダ・ボッソ・ドス・モウロス">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1002352.webp" alt="カルサーダ・ボッソ・ドス・モウロス">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">カルサーダ・ボッソ・ドス・モウロス</h4>
+                                <p class="spot-list-description">メインストリートから外れた小道。リスボンを象徴する急な坂に、色とりどりに塗られた家々の壁、窓から顔を出す洗濯物、そして足元に歴史を刻むゴツゴツとした石畳。ガイドブックには載っていない、あなただけのリスボンを見つけたいなら、ぜひこの坂道を訪れてみてください。</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_68624d72d478e">
+                        <a href="?spot_id=spot_68624d72d478e"
+                            class="spot-list-link"
+                            data-spot-id="spot_68624d72d478e"
+                            aria-label="LX Factory">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1001898.webp" alt="LX Factory">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">LX Factory</h4>
+                                <p class="spot-list-description">工場跡地に花開いた、リスボン最先端のカルチャー発信地 19世紀の巨大な繊維工場跡地をリノベーションして生まれた、リスボンで最もクールでクリエイティブな複合施設。インダストリアルな雰囲気を色濃く残す敷地内には、個性的なショップ、アーティストのアトリエ、おしゃれなレストランやカフェ、そして世界的に有名な書店などが迷路のように軒を連ねていま?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_6862501dd1b69">
+                        <a href="?spot_id=spot_6862501dd1b69"
+                            class="spot-list-link"
+                            data-spot-id="spot_6862501dd1b69"
+                            aria-label="ビカのケーブルカーが走る坂道 (Rua da Bica de Duarte Belo)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1002506.webp" alt="ビカのケーブルカーが走る坂道 (Rua da Bica de Duarte Belo)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">ビカのケーブルカーが走る坂道 (Rua da Bica de Duarte Belo)</h4>
+                                <p class="spot-list-description">リスボンを象徴する、世界で最も絵になる路面電車   リスボンの写真といえば、多くの人がこの光景を思い浮かべるでしょう。急な石畳の坂道を、愛らしい黄色いケーブルカー（Elevador da Bica）がゆっくりと上り下りする、まさに「絵葉書の中の世界」がここにあります。 両側にはカラフルな建物がびっしりと並び、窓辺には洗濯物がはためく。その坂道の向こうには、?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_6862548d53868">
+                        <a href="?spot_id=spot_6862548d53868"
+                            class="spot-list-link"
+                            data-spot-id="spot_6862548d53868"
+                            aria-label="城壁沿いのパノラマ散歩道 (Costa do Castelo)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1002402.webp" alt="城壁沿いのパノラマ散歩道 (Costa do Castelo)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">城壁沿いのパノラマ散歩道 (Costa do Castelo)</h4>
+                                <p class="spot-list-description">サン・ジョルジェ城の麓を歩く、絶景の隠れルート ここは特定の展望台ではなく、サン・ジョルジェ城の壮大な城壁に沿って続く、歴史と景色が融合した美しい散歩道です。観光客で賑わう城の入口から少し外れるだけで、驚くほど静かで落ち着いた雰囲気に包まれます。 道の片側には苔むした古い城壁がそびえ、もう片側にはリスボンで最も古い地区の一つ、モウラリ</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_686254fce4956">
+                        <a href="?spot_id=spot_686254fce4956"
+                            class="spot-list-link"
+                            data-spot-id="spot_686254fce4956"
+                            aria-label="カイス・ド・ソドレ (Cais do Sodré)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1001221.webp" alt="カイス・ド・ソドレ (Cais do Sodré)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">カイス・ド・ソドレ (Cais do Sodré)</h4>
+                                <p class="spot-list-description">昼は交通の要、夜は歓楽街。リスボンの鼓動が聞こえる場所   かつては船乗りたちが集う港町、今ではリスボンで最も活気あふれるエリアの一つ。カイス・ド・ソドレは、メトロ、電車、バス、そして対岸へ渡るフェリーが集まる巨大な交通ターミナルであり、夜になるとリスボン随一のナイトライフの中心地へと姿を変えます。</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_686258b3a9bc9">
+                        <a href="?spot_id=spot_686258b3a9bc9"
+                            class="spot-list-link"
+                            data-spot-id="spot_686258b3a9bc9"
+                            aria-label="コメルシオ広場 (Praça do Comércio)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1011985.webp" alt="コメルシオ広場 (Praça do Comércio)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">コメルシオ広場 (Praça do Comércio)</h4>
+                                <p class="spot-list-description">テージョ川に開かれた、リスボンの壮大な玄関口 かつて王宮があった場所に広がる、ヨーロッパで最も美しい広場の一つ。三方を美しい黄色の回廊に囲まれ、南側は雄大なテージョ川へと開かれています。その開放感と壮大なスケールは、大航海時代の栄光と、1755年の大地震からの復興を象徴しています。 広場の中央にはジョゼ1世の騎馬像が立ち、北側には壮麗な「勝?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_68625e43f2c29">
+                        <a href="?spot_id=spot_68625e43f2c29"
+                            class="spot-list-link"
+                            data-spot-id="spot_68625e43f2c29"
+                            aria-label="国立パンテオン（サンタ・エングラシア教会） (Panteão Nacional)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1002907.webp" alt="国立パンテオン（サンタ・エングラシア教会） (Panteão Nacional)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">国立パンテオン（サンタ・エングラシア教会） (Panteão Nacional)</h4>
+                                <p class="spot-list-description">ポルトガルの魂が眠る、英雄たちが見守る天空のパノラマ   アルファマの丘に白く輝く巨大なドームが目印の、ポルトガルの偉人たちが眠る荘厳な国立霊廟（サンタ・エングラシア教会としても知られています）。その内部は、大航海時代の探検家から伝説的なファド歌手まで、国の歴史を築いた英雄たちのための静かで神聖な空間です。 しかし、この場所の最大の魅力</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_68626141cad42">
+                        <a href="?spot_id=spot_68626141cad42"
+                            class="spot-list-link"
+                            data-spot-id="spot_68626141cad42"
+                            aria-label="ピンクストリート (Pink Street)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1002315.webp" alt="ピンクストリート (Pink Street)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">ピンクストリート (Pink Street)</h4>
+                                <p class="spot-list-description">リスボンで最もインスタジェニックな場所の一つ。カイス・ド・ソドレ地区にあるこの通りの正式名称は「Rua Nova do Carvalho」ですが、地面が鮮やかなピンク色に塗られていることから、誰もが「ピンクストリート」と呼びます。 かつては船乗りたちが集う少しワイルドなエリアでしたが、再開発プロジェクトによってリスボン屈指のおしゃれなナイトライフの中心地へと?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_68626388ca652">
+                        <a href="?spot_id=spot_68626388ca652"
+                            class="spot-list-link"
+                            data-spot-id="spot_68626388ca652"
+                            aria-label="トレル庭園 (Jardim do Torel)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1003399.webp" alt="トレル庭園 (Jardim do Torel)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">トレル庭園 (Jardim do Torel)</h4>
+                                <p class="spot-list-description">都会の喧騒を忘れる、丘の上の秘密の庭園   アヴェニーダ・ダ・リベルダーデを見下ろす丘の上にある、地元の人々に愛される隠れ家的な公園。有名な展望台ほどの混雑はなく、木陰のベンチに座って静かにリスボンの街並みを眺めることができる、穏やかな時間が流れる場所です。 この庭園の最大の特徴は、夏の間だけ中央の噴水が市民に開放され、「都会のビーチ」</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_687b8ca651bc9">
+                        <a href="?spot_id=spot_687b8ca651bc9"
+                            class="spot-list-link"
+                            data-spot-id="spot_687b8ca651bc9"
+                            aria-label="オライアス駅 (Estação Olaias)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1014341.webp" alt="オライアス駅 (Estação Olaias)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">オライアス駅 (Estação Olaias)</h4>
+                                <p class="spot-list-description">地下に広がる、SF映画のような色彩の神殿。   ここはただの地下鉄の駅ではありません。リスボンメトロ赤線にあるオライアス駅は、一歩足を踏み入れると、まるで未来の世界か異次元空間に迷い込んだかのような錯覚に陥る、巨大なアート作品です。 1998年のリスボン万博に合わせて建築家トマス・タヴェイラが設計したこの空間は、大胆な原色、奇抜な形の柱、そして</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_6884a67ab547d">
+                        <a href="?spot_id=spot_6884a67ab547d"
+                            class="spot-list-link"
+                            data-spot-id="spot_6884a67ab547d"
+                            aria-label="レコルヒメント展望台 (Miradouro do Recolhimento)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1014650.webp" alt="レコルヒメント展望台 (Miradouro do Recolhimento)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">レコルヒメント展望台 (Miradouro do Recolhimento)</h4>
+                                <p class="spot-list-description">サン・ジョルジェ城の隣に隠された、秘密のテラス。 サン・ジョルジェ城のすぐ東側、観光客の喧騒が嘘のように静まり返る場所に、この隠れ家のような展望台はあります。城の入場券は不要で、誰でも自由に訪れることができる秘密のスポットです。 目の前には、アルファマ地区のオレンジ色の屋根が広がり、白く輝くサン・ヴィセンテ・デ・フォーラ教会や国立パン</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_6884a732d10c4">
+                        <a href="?spot_id=spot_6884a732d10c4"
+                            class="spot-list-link"
+                            data-spot-id="spot_6884a732d10c4"
+                            aria-label="聖エステバン展望台 (Miradouro de Santo Estêvão)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1014589.webp" alt="聖エステバン展望台 (Miradouro de Santo Estêvão)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">聖エステバン展望台 (Miradouro de Santo Estêvão)</h4>
+                                <p class="spot-list-description">白い教会とテージョ川を望む、静寂のリバーサイドテラス。   アルファマ地区の迷路のような路地の奥、聖エステバン教会の前にひっそりと佇む展望台。有名なポルタス・ド・ソル展望台の喧騒から離れ、地元の人々に愛される穏やかな時間が流れています。 目の前には遮るものなく雄大なテージョ川が広がり、行き交うクルーズ船やフェリーをのんびりと眺めることが</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_6884a81a1edfc">
+                        <a href="?spot_id=spot_6884a81a1edfc"
+                            class="spot-list-link"
+                            data-spot-id="spot_6884a81a1edfc"
+                            aria-label="オビドス伯爵の岩の展望台 (Miradouro da Rocha Conde de Óbidos)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1014731.webp" alt="オビドス伯爵の岩の展望台 (Miradouro da Rocha Conde de Óbidos)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">オビドス伯爵の岩の展望台 (Miradouro da Rocha Conde de Óbidos)</h4>
+                                <p class="spot-list-description">美術館の庭から望む、夕景の特等席。   リスボンを代表する国立古美術館（Museu Nacional de Arte Antiga）の美しい庭園に併設された、川沿いの展望テラス。観光客で賑わう中心部から少し離れたこの場所は、まさに大人のための隠れ家です。 緑豊かな庭園のカフェでくつろぎながら、目の前に広がるテージョ川、活気ある港、そして遠くにそびえる4月25日橋とクリスト・レイ?</p>
+                            </div>
+                        </a>
+                    </li>
+                                    <li class="spot-list-item" data-spot-id="spot_6884a88f2d524">
+                        <a href="?spot_id=spot_6884a88f2d524"
+                            class="spot-list-link"
+                            data-spot-id="spot_6884a88f2d524"
+                            aria-label="ネセシダーデス広場の展望台 (Miradouro do Largo das Necessidades)">
+                            <div class="spot-list-thumbnail">
+                                                                    <img src="assets/img/thumb/P1014756.webp" alt="ネセシダーデス広場の展望台 (Miradouro do Largo das Necessidades)">
+                                                            </div>
+                            <div class="spot-list-info">
+                                <h4 class="spot-list-title">ネセシダーデス広場の展望台 (Miradouro do Largo das Necessidades)</h4>
+                                <p class="spot-list-description">王宮の隣に佇む、静寂のパノラマビュー。 ネセシダーデス宮殿（現・外務省）の目の前に広がる、緑豊かで落ち着いた雰囲気の展望台。リスボンの主要な観光ルートから少し外れているため、訪れる人は少なく、そのほとんどが地元の人々です。 広大なネセシダーデス公園の入り口に位置し、テージョ川、壮大な4月25日橋、対岸の街並みを静かに一望できます。都会の喧</p>
+                            </div>
+                        </a>
+                    </li>
+                            </ul>
+        </div>
+    </div>
+    <!-- Model Routes Overlay -->
+    <div id="model-routes-overlay" class="model-routes-overlay"></div>
+    <div id="spot-info-panel" class="spot-info-panel">
+        <button class="close-btn" id="close-spot-info"></button>
+        <div id="spot-image-slider-container"></div>
+        <div class="spot-info-content">
+            <div id="spot-list-view" style="display:none;"></div>
+            <div class="spot-info-container">
+                <h2 id="spot-title"></h2>
+                <div id="spot-category" class="spot-category"></div>
+                <div id="spot-action-buttons">
+                    <button id="googlemap-search-btn">
+                        <img src="assets/icons/explore_24.svg" alt="GoogleMap検索"
+                            width="24" height="24" />
+                        <span>GoogleMap検索</span>
+                    </button>
+                    <button id="spot-share-btn" class="spot-share-btn">
+                        <img src="assets/icons/share_24.svg" alt="シェア" width="24"
+                            height="24" />
+                        <span>シェア</span>
+                    </button>
+                </div>
+                <div id="spot-description"></div>
+            </div>
+        </div>
+    </div>
+    <div id="spot-info-overlay" class="spot-info-overlay"></div>
+    <!-- Gallery Modal -->
+    <div id="gallery-modal" class="gallery-modal">
+        <div id="gallery-category-filter" class="category-filter-bar">
+            <div class="category-scroller" id="gallery-category-scroller">
+                <div class="scroll-arrow left">‹</div>
+                <div class="category-scroll-wrapper">
+                    <div class="category-buttons">
+                        <button class="category-filter-btn active" data-category="すべて">すべて</button>
+                                                    <button class="category-filter-btn" data-category="展望台">展望台</button>
+                                                    <button class="category-filter-btn" data-category="名所">名所</button>
+                                            </div>
+                </div>
+                <div class="scroll-arrow right">›</div>
+            </div>
+        </div>
+        <ul id="gallery-masonry">
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb7cebda16"
+                    data-spot-title="ドーカ・ド・ポソ・ド・ビスポ (Doca do Poço do Bispo)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001711.webp" alt="ドーカ・ド・ポソ・ド・ビスポ (Doca do Poço do Bispo)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685efb931431b"
+                    data-spot-title="カルサーダ・ボッソ・ドス・モウロス"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/500sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002353.webp" alt="カルサーダ・ボッソ・ドス・モウロス" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb2e830dd2"
+                    data-spot-title="プラゼーレス墓地 ( Cemitério dos Prazeres )"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/250sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1000978.webp" alt="プラゼーレス墓地 ( Cemitério dos Prazeres )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685efb931431b"
+                    data-spot-title="カルサーダ・ボッソ・ドス・モウロス"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/60sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002352.webp" alt="カルサーダ・ボッソ・ドス・モウロス" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68626388ca652"
+                    data-spot-title="トレル庭園 (Jardim do Torel)"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/100sec, ISO100, ©K.Yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1003397.webp" alt="トレル庭園 (Jardim do Torel)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6862501dd1b69"
+                    data-spot-title="ビカのケーブルカーが走る坂道 (Rua da Bica de Duarte Belo)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/80sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002503.webp" alt="ビカのケーブルカーが走る坂道" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686254fce4956"
+                    data-spot-title="カイス・ド・ソドレ (Cais do Sodré)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/400sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1001228.webp" alt="カイス・ド・ソドレ (Cais do Sodré)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb1ddaa65b"
+                    data-spot-title="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )"
+                    data-image-index="5"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S5M2, 135mm F1.8 DG HSM | Art 017, 135mm, 1/60sec, ISO1000, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011256.webp" alt="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68625e43f2c29"
+                    data-spot-title="国立パンテオン（サンタ・エングラシア教会） (Panteão Nacional)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/250sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002907.webp" alt="国立パンテオン（サンタ・エングラシア教会） (Panteão Nacional / Igreja de Santa Engrácia)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686258b3a9bc9"
+                    data-spot-title="コメルシオ広場 (Praça do Comércio)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/500sec, ISO100, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011985.webp" alt="コメルシオ広場 (Praça do Comércio)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6862548d53868"
+                    data-spot-title="城壁沿いのパノラマ散歩道 (Costa do Castelo)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/200sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002404.webp" alt="城壁沿いのパノラマ散歩道 (Costa do Castelo)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686258b3a9bc9"
+                    data-spot-title="コメルシオ広場 (Praça do Comércio)"
+                    data-image-index="6"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/50sec, ISO2000">
+                    <img loading="lazy" src="assets/img/full/P1002099.webp" alt="コメルシオ広場 (Praça do Comércio)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685f8a41bda12"
+                    data-spot-title="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)"
+                    data-image-index="0"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/320sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002545.webp" alt="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6862501dd1b69"
+                    data-spot-title="ビカのケーブルカーが走る坂道 (Rua da Bica de Duarte Belo)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/80sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002506.webp" alt="ビカのケーブルカーが走る坂道" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a81a1edfc"
+                    data-spot-title="オビドス伯爵の岩の展望台 (Miradouro da Rocha Conde de Óbidos)"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/200sec, ISO100, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014737.webp" alt="オビドス伯爵の岩の展望台 (Miradouro da Rocha Conde de Óbidos)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6862548d53868"
+                    data-spot-title="城壁沿いのパノラマ散歩道 (Costa do Castelo)"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/1000sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002989.webp" alt="城壁沿いのパノラマ散歩道 (Costa do Castelo)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eaf1243683"
+                    data-spot-title="グラッサ庭園 ( Jardim da Graça )"
+                    data-image-index="7"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S5M2, 135mm F1.8 DG HSM | Art 017, 135mm, 1/1600sec, ISO1250, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011395.webp" alt="グラッサ庭園 ( Jardim da Graça )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686254fce4956"
+                    data-spot-title="カイス・ド・ソドレ (Cais do Sodré)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/5000sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1001221.webp" alt="カイス・ド・ソドレ (Cais do Sodré)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eaf1243683"
+                    data-spot-title="グラッサ庭園 ( Jardim da Graça )"
+                    data-image-index="1"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/320sec, ISO100, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011635.webp" alt="グラッサ庭園 ( Jardim da Graça )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685ebc98101b7"
+                    data-spot-title="カミーニョ・ダ・アグア (Caminho da Água)"
+                    data-image-index="6"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001779.webp" alt="カミーニョ・ダ・アグア (Caminho da Água)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685ebc98101b7"
+                    data-spot-title="カミーニョ・ダ・アグア (Caminho da Água)"
+                    data-image-index="4"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001774.webp" alt="カミーニョ・ダ・アグア (Caminho da Água)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a81a1edfc"
+                    data-spot-title="オビドス伯爵の岩の展望台 (Miradouro da Rocha Conde de Óbidos)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/250sec, ISO100, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014734-2.webp" alt="オビドス伯爵の岩の展望台 (Miradouro da Rocha Conde de Óbidos)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685ebd356d0cc"
+                    data-spot-title="4月25日橋 ( Ponte 25 de Abril )"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/250sec, ISO160">
+                    <img loading="lazy" src="assets/img/full/P1001969.webp" alt="4月25日橋 ( Ponte 25 de Abril )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685ebc98101b7"
+                    data-spot-title="カミーニョ・ダ・アグア (Caminho da Água)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/125sec, ISO800, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011448.webp" alt="カミーニョ・ダ・アグア (Caminho da Água)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb36786e7c"
+                    data-spot-title="ペーニャ・デ・フランサ展望台 ( Miradouro da Penha de França )"
+                    data-image-index="0"
+                    data-category="展望台"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001444.webp" alt="ペーニャ・デ・フランサ展望台 ( Miradouro da Penha de França )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685ebd356d0cc"
+                    data-spot-title="4月25日橋 ( Ponte 25 de Abril )"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/250sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1001979.webp" alt="4月25日橋 ( Ponte 25 de Abril )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685f8d0b32de7"
+                    data-spot-title="サンタ・ルジア展望台 (Miradouro de Santa Luzia)"
+                    data-image-index="0"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/50sec, ISO160">
+                    <img loading="lazy" src="assets/img/full/P1002048.webp" alt="サンタ・ルジア展望台 (Miradouro de Santa Luzia)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb7cebda16"
+                    data-spot-title="ドーカ・ド・ポソ・ド・ビスポ (Doca do Poço do Bispo)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001710.webp" alt="ドーカ・ド・ポソ・ド・ビスポ (Doca do Poço do Bispo)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb253830e9"
+                    data-spot-title="エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)"
+                    data-image-index="2"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 70mm, 1/25sec, ISO1600, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1010848.webp" alt="エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb253830e9"
+                    data-spot-title="エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)"
+                    data-image-index="0"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/250sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1000757.webp" alt="エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68625e43f2c29"
+                    data-spot-title="国立パンテオン（サンタ・エングラシア教会） (Panteão Nacional)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/800sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1001268.webp" alt="国立パンテオン（サンタ・エングラシア教会） (Panteão Nacional / Igreja de Santa Engrácia)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a732d10c4"
+                    data-spot-title="聖エステバン展望台 (Miradouro de Santo Estêvão)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/2500sec, ISO500, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014599.webp" alt="聖エステバン展望台 (Miradouro de Santo Estêvão)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_687b8ca651bc9"
+                    data-spot-title="オライアス駅 (Estação Olaias)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1014341.webp" alt="オライアス駅 (Estação Olaias)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685ebc98101b7"
+                    data-spot-title="カミーニョ・ダ・アグア (Caminho da Água)"
+                    data-image-index="3"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001771.webp" alt="カミーニョ・ダ・アグア (Caminho da Água)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb09782fa1"
+                    data-spot-title="モンテ・アグード展望台 ( Miradouro do Monte Agudo )"
+                    data-image-index="2"
+                    data-category="展望台"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001470.webp" alt="Viewpoint of Monte Agudo" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685f8a41bda12"
+                    data-spot-title="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)"
+                    data-image-index="1"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/5000sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002647.webp" alt="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb253830e9"
+                    data-spot-title="エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)"
+                    data-image-index="1"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/15sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1000688.webp" alt="エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb253830e9"
+                    data-spot-title="エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)"
+                    data-image-index="3"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 70mm, 1/3sec, ISO3200, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1010843-2.webp" alt="エドゥアルド7世公園展望台 (Miradouro do Parque Eduardo VII)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68624d72d478e"
+                    data-spot-title="LX Factory"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/125sec, ISO1600">
+                    <img loading="lazy" src="assets/img/full/P1001898.webp" alt="LX Factory" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eaf1243683"
+                    data-spot-title="グラッサ庭園 ( Jardim da Graça )"
+                    data-image-index="6"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/500sec, ISO640">
+                    <img loading="lazy" src="assets/img/full/P1001523.webp" alt="グラッサ庭園 ( Jardim da Graça )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68624d72d478e"
+                    data-spot-title="LX Factory"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/160sec, ISO5000">
+                    <img loading="lazy" src="assets/img/full/P1001933.webp" alt="LX Factory" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb09782fa1"
+                    data-spot-title="モンテ・アグード展望台 ( Miradouro do Monte Agudo )"
+                    data-image-index="3"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/250sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002279.webp" alt="Viewpoint of Monte Agudo" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb7cebda16"
+                    data-spot-title="ドーカ・ド・ポソ・ド・ビスポ (Doca do Poço do Bispo)"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/100sec, ISO125">
+                    <img loading="lazy" src="assets/img/full/P1001735.webp" alt="ドーカ・ド・ポソ・ド・ビスポ (Doca do Poço do Bispo)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb1ddaa65b"
+                    data-spot-title="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )"
+                    data-image-index="0"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S5M2, 135mm F1.8 DG HSM | Art 017, 135mm, 1/60sec, ISO640, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011255.webp" alt="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686258b3a9bc9"
+                    data-spot-title="コメルシオ広場 (Praça do Comércio)"
+                    data-image-index="4"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/8000sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1001201.webp" alt="コメルシオ広場 (Praça do Comércio)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68626388ca652"
+                    data-spot-title="トレル庭園 (Jardim do Torel)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/125sec, ISO100, ©K.Yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1003399.webp" alt="トレル庭園 (Jardim do Torel)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eaf1243683"
+                    data-spot-title="グラッサ庭園 ( Jardim da Graça )"
+                    data-image-index="5"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/400sec, ISO800">
+                    <img loading="lazy" src="assets/img/full/P1001511.webp" alt="グラッサ庭園 ( Jardim da Graça )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb1ddaa65b"
+                    data-spot-title="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )"
+                    data-image-index="4"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S5M2, 135mm F1.8 DG HSM | Art 017, 135mm, 1/60sec, ISO800, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011253.webp" alt="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685f8d0b32de7"
+                    data-spot-title="サンタ・ルジア展望台 (Miradouro de Santa Luzia)"
+                    data-image-index="3"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/320sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002638.webp" alt="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a81a1edfc"
+                    data-spot-title="オビドス伯爵の岩の展望台 (Miradouro da Rocha Conde de Óbidos)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 46mm, 1/160sec, ISO100, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014731.webp" alt="オビドス伯爵の岩の展望台 (Miradouro da Rocha Conde de Óbidos)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68626141cad42"
+                    data-spot-title="ピンクストリート (Pink Street)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1002315.webp" alt="ピンクストリート (Pink Street)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685e445bd70b4"
+                    data-spot-title="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara ) "
+                    data-image-index="1"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/250sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1003197.webp" alt="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb1ddaa65b"
+                    data-spot-title="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )"
+                    data-image-index="2"
+                    data-category="展望台"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001273.webp" alt="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a67ab547d"
+                    data-spot-title="レコルヒメント展望台 (Miradouro do Recolhimento)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 56mm, 1/1250sec, ISO500, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014650.webp" alt="レコルヒメント展望台 (Miradouro do Recolhimento)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685f8d0b32de7"
+                    data-spot-title="サンタ・ルジア展望台 (Miradouro de Santa Luzia)"
+                    data-image-index="1"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/160sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002043.webp" alt="サンタ・ルジア展望台 (Miradouro de Santa Luzia)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a88f2d524"
+                    data-spot-title="ネセシダーデス広場の展望台 (Miradouro do Largo das Necessidades)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 60mm, 1/125sec, ISO100, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014756.webp" alt="ネセシダーデス広場の展望台 (Miradouro do Largo das Necessidades)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a732d10c4"
+                    data-spot-title="聖エステバン展望台 (Miradouro de Santo Estêvão)"
+                    data-image-index="3"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 56mm, 1/2000sec, ISO500, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014591.webp" alt="聖エステバン展望台 (Miradouro de Santo Estêvão)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685ebd356d0cc"
+                    data-spot-title="4月25日橋 ( Ponte 25 de Abril )"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/250sec, ISO125">
+                    <img loading="lazy" src="assets/img/full/P1001974.webp" alt="4月25日橋 ( Ponte 25 de Abril )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eaf1243683"
+                    data-spot-title="グラッサ庭園 ( Jardim da Graça )"
+                    data-image-index="2"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/320sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002656.webp" alt="グラッサ庭園 ( Jardim da Graça )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68624d72d478e"
+                    data-spot-title="LX Factory"
+                    data-image-index="4"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/100sec, ISO1250">
+                    <img loading="lazy" src="assets/img/full/P1001931.webp" alt="LX Factory" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685f8d0b32de7"
+                    data-spot-title="サンタ・ルジア展望台 (Miradouro de Santa Luzia)"
+                    data-image-index="2"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/2000sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002646.webp" alt="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a88f2d524"
+                    data-spot-title="ネセシダーデス広場の展望台 (Miradouro do Largo das Necessidades)"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/200sec, ISO100, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014766.webp" alt="ネセシダーデス広場の展望台 (Miradouro do Largo das Necessidades)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a88f2d524"
+                    data-spot-title="ネセシダーデス広場の展望台 (Miradouro do Largo das Necessidades)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 44mm, 1/250sec, ISO100, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014761.webp" alt="ネセシダーデス広場の展望台 (Miradouro do Largo das Necessidades)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a732d10c4"
+                    data-spot-title="聖エステバン展望台 (Miradouro de Santo Estêvão)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/3200sec, ISO500, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014589.webp" alt="聖エステバン展望台 (Miradouro de Santo Estêvão)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68626388ca652"
+                    data-spot-title="トレル庭園 (Jardim do Torel)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/40sec, ISO100, ©K.Yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1003396.webp" alt="トレル庭園 (Jardim do Torel)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686296518c89b"
+                    data-spot-title="サンタ・カタリーナ展望台 / アダマストール (Jardim do Alto de Santa Catarina / Adamastor)"
+                    data-image-index="2"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/160sec, ISO100, ©K.Yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1003636.webp" alt="サンタ・カタリーナ展望台 / アダマストール (Jardim do Alto de Santa Catarina / Adamastor)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eaf1243683"
+                    data-spot-title="グラッサ庭園 ( Jardim da Graça )"
+                    data-image-index="4"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 70mm, 1/125sec, ISO1600, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1010917.webp" alt="グラッサ庭園 ( Jardim da Graça )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68624c886dd82"
+                    data-spot-title="Miradouro sob a Ponte 25 de Abril"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/200sec, ISO200">
+                    <img loading="lazy" src="assets/img/full/P1001984.webp" alt="Miradouro sob a Ponte 25 de Abril" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eaf1243683"
+                    data-spot-title="グラッサ庭園 ( Jardim da Graça )"
+                    data-image-index="0"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/400sec, ISO400">
+                    <img loading="lazy" src="assets/img/full/P1001509.webp" alt="グラッサ庭園 ( Jardim da Graça )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685f8a41bda12"
+                    data-spot-title="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)"
+                    data-image-index="3"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 31mm, 1/20sec, ISO3200, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1010944.webp" alt="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68624d72d478e"
+                    data-spot-title="LX Factory"
+                    data-image-index="6"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/160sec, ISO6400">
+                    <img loading="lazy" src="assets/img/full/P1001936.webp" alt="LX Factory" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685e445bd70b4"
+                    data-spot-title="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara ) "
+                    data-image-index="4"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/40sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1003193.webp" alt="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685ebd356d0cc"
+                    data-spot-title="4月25日橋 ( Ponte 25 de Abril )"
+                    data-image-index="3"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/250sec, ISO160">
+                    <img loading="lazy" src="assets/img/full/P1001982.webp" alt="4月25日橋 ( Ponte 25 de Abril )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68624d72d478e"
+                    data-spot-title="LX Factory"
+                    data-image-index="5"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/160sec, ISO6400">
+                    <img loading="lazy" src="assets/img/full/P1001935.webp" alt="LX Factory" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686254fce4956"
+                    data-spot-title="カイス・ド・ソドレ (Cais do Sodré)"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1003089.webp" alt="カイス・ド・ソドレ (Cais do Sodré)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb2e830dd2"
+                    data-spot-title="プラゼーレス墓地 ( Cemitério dos Prazeres )"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/320sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1000975.webp" alt="プラゼーレス墓地 ( Cemitério dos Prazeres )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68626141cad42"
+                    data-spot-title="ピンクストリート (Pink Street)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1002316.webp" alt="ピンクストリート (Pink Street)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685f8d0b32de7"
+                    data-spot-title="サンタ・ルジア展望台 (Miradouro de Santa Luzia)"
+                    data-image-index="5"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/250sec, ISO100, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011673.webp" alt="サンタ・ルジア展望台 (Miradouro de Santa Luzia)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb36786e7c"
+                    data-spot-title="ペーニャ・デ・フランサ展望台 ( Miradouro da Penha de França )"
+                    data-image-index="1"
+                    data-category="展望台"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001445.webp" alt="ペーニャ・デ・フランサ展望台 ( Miradouro da Penha de França )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a67ab547d"
+                    data-spot-title="レコルヒメント展望台 (Miradouro do Recolhimento)"
+                    data-image-index="3"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/1600sec, ISO500, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014637.webp" alt="レコルヒメント展望台 (Miradouro do Recolhimento)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68624c886dd82"
+                    data-spot-title="Miradouro sob a Ponte 25 de Abril"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/200sec, ISO200">
+                    <img loading="lazy" src="assets/img/full/P1001991.webp" alt="Miradouro sob a Ponte 25 de Abril" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_687b8ca651bc9"
+                    data-spot-title="オライアス駅 (Estação Olaias)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1014335.webp" alt="オライアス駅 (Estação Olaias)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686258b3a9bc9"
+                    data-spot-title="コメルシオ広場 (Praça do Comércio)"
+                    data-image-index="3"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 70mm, 1/5000sec, ISO100, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011988.webp" alt="コメルシオ広場 (Praça do Comércio)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685f8a41bda12"
+                    data-spot-title="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)"
+                    data-image-index="2"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/20sec, ISO3200, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1010938.webp" alt="ポルタス・ド・ソル展望台 (Miradouro das Portas do Sol)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68625e43f2c29"
+                    data-spot-title="国立パンテオン（サンタ・エングラシア教会） (Panteão Nacional)"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/500sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002572.webp" alt="国立パンテオン（サンタ・エングラシア教会） (Panteão Nacional / Igreja de Santa Engrácia)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eaf1243683"
+                    data-spot-title="グラッサ庭園 ( Jardim da Graça )"
+                    data-image-index="3"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/160sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002655.webp" alt="グラッサ庭園 ( Jardim da Graça )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb1ddaa65b"
+                    data-spot-title="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )"
+                    data-image-index="1"
+                    data-category="展望台"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001271.webp" alt="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68624d72d478e"
+                    data-spot-title="LX Factory"
+                    data-image-index="3"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/125sec, ISO6400">
+                    <img loading="lazy" src="assets/img/full/P1001914.webp" alt="LX Factory" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_687b8ca651bc9"
+                    data-spot-title="オライアス駅 (Estação Olaias)"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1014334.webp" alt="オライアス駅 (Estação Olaias)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686258b3a9bc9"
+                    data-spot-title="コメルシオ広場 (Praça do Comércio)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/320sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002091.webp" alt="コメルシオ広場 (Praça do Comércio)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686258b3a9bc9"
+                    data-spot-title="コメルシオ広場 (Praça do Comércio)"
+                    data-image-index="5"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 70mm, 1/30sec, ISO3200, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011012.webp" alt="コメルシオ広場 (Praça do Comércio)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686296518c89b"
+                    data-spot-title="サンタ・カタリーナ展望台 / アダマストール (Jardim do Alto de Santa Catarina / Adamastor)"
+                    data-image-index="0"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/250sec, ISO100, ©K.Yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1003633.webp" alt="サンタ・カタリーナ展望台 / アダマストール (Jardim do Alto de Santa Catarina / Adamastor)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_68624d72d478e"
+                    data-spot-title="LX Factory"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/250sec, ISO6400">
+                    <img loading="lazy" src="assets/img/full/P1001912.webp" alt="LX Factory" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb1ddaa65b"
+                    data-spot-title="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )"
+                    data-image-index="3"
+                    data-category="展望台"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001276.webp" alt="セニョーラ・ド・モンテ展望台 ( Miradouro da Senhora do Monte )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a732d10c4"
+                    data-spot-title="聖エステバン展望台 (Miradouro de Santo Estêvão)"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/4000sec, ISO500, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014581.webp" alt="聖エステバン展望台 (Miradouro de Santo Estêvão)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685e445bd70b4"
+                    data-spot-title="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara ) "
+                    data-image-index="3"
+                    data-category="展望台"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1013700.webp" alt="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb09782fa1"
+                    data-spot-title="モンテ・アグード展望台 ( Miradouro do Monte Agudo )"
+                    data-image-index="1"
+                    data-category="展望台"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001469.webp" alt="Viewpoint of Monte Agudo" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb2e830dd2"
+                    data-spot-title="プラゼーレス墓地 ( Cemitério dos Prazeres )"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/200sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1000968.webp" alt="プラゼーレス墓地 ( Cemitério dos Prazeres )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685eb09782fa1"
+                    data-spot-title="モンテ・アグード展望台 ( Miradouro do Monte Agudo )"
+                    data-image-index="0"
+                    data-category="展望台"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001468.webp" alt="Viewpoint of Monte Agudo" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a67ab547d"
+                    data-spot-title="レコルヒメント展望台 (Miradouro do Recolhimento)"
+                    data-image-index="1"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/2000sec, ISO500, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014628.webp" alt="レコルヒメント展望台 (Miradouro do Recolhimento)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6862548d53868"
+                    data-spot-title="城壁沿いのパノラマ散歩道 (Costa do Castelo)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/320sec, ISO100">
+                    <img loading="lazy" src="assets/img/full/P1002402.webp" alt="城壁沿いのパノラマ散歩道 (Costa do Castelo)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685f8d0b32de7"
+                    data-spot-title="サンタ・ルジア展望台 (Miradouro de Santa Luzia)"
+                    data-image-index="4"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 36mm, 1/500sec, ISO100, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011671.webp" alt="サンタ・ルジア展望台 (Miradouro de Santa Luzia)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685e445bd70b4"
+                    data-spot-title="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara ) "
+                    data-image-index="2"
+                    data-category="展望台"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1013698.webp" alt="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686258b3a9bc9"
+                    data-spot-title="コメルシオ広場 (Praça do Comércio)"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, 135mm F1.8 DG HSM | Art 017, 135mm, 1/2500sec, ISO200, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011359.webp" alt="コメルシオ広場 (Praça do Comércio)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_6884a67ab547d"
+                    data-spot-title="レコルヒメント展望台 (Miradouro do Recolhimento)"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/1250sec, ISO500, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1014648.webp" alt="レコルヒメント展望台 (Miradouro do Recolhimento)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_686296518c89b"
+                    data-spot-title="サンタ・カタリーナ展望台 / アダマストール (Jardim do Alto de Santa Catarina / Adamastor)"
+                    data-image-index="1"
+                    data-category="展望台"
+                    data-description="Panasonic DC-S9, 45mm F2.8 DG DN | Contemporary 019, 45mm, 1/320sec, ISO100, ©K.Yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1003616.webp" alt="サンタ・カタリーナ展望台 / アダマストール (Jardim do Alto de Santa Catarina / Adamastor)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685ebc98101b7"
+                    data-spot-title="カミーニョ・ダ・アグア (Caminho da Água)"
+                    data-image-index="0"
+                    data-category="名所"
+                    data-description="Panasonic DC-S5M2, LUMIX S 24-70/F2.8, 24mm, 1/250sec, ISO200, ©k.yamauchi">
+                    <img loading="lazy" src="assets/img/full/P1011415.webp" alt="カミーニョ・ダ・アグア (Caminho da Água)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685e445bd70b4"
+                    data-spot-title="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara ) "
+                    data-image-index="0"
+                    data-category="展望台"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1013696.webp" alt="サン・ペドロ・デ・アルカンタラ展望台 ( Miradouro de São Pedro de Alcântara )" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685ebc98101b7"
+                    data-spot-title="カミーニョ・ダ・アグア (Caminho da Água)"
+                    data-image-index="2"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001767.webp" alt="カミーニョ・ダ・アグア (Caminho da Água)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                            <li class="gallery-item"
+                    data-spot-id="spot_685ebc98101b7"
+                    data-spot-title="カミーニョ・ダ・アグア (Caminho da Água)"
+                    data-image-index="5"
+                    data-category="名所"
+                    data-description="">
+                    <img loading="lazy" src="assets/img/full/P1001776.webp" alt="カミーニョ・ダ・アグア (Caminho da Água)" class="gallery-image">
+                    <div class="gallery-overlay">
+                        <button class="gallery-detail-btn">
+                            <img src="assets/icons/pin_drop_24.svg" alt="Map access">
+                        </button>
+                        <button class="gallery-share-btn">
+                            <img src="assets/icons/upload_24.svg" alt="Share">
+                        </button>
+                    </div>
+                </li>
+                        </う>
+            <button id="gallery-close-btn" class="close-spot-info gallery-close-btn close-btn"></button>
+    </div>
+    <!-- Menu Panel -->
+    <div id="menu-panel" class="menu-panel">
+        <div class="menu-panel-content">
+            <button id="menu-close-btn" class="menu-close-btn">×</button>
+            <div class="menu-items">
+                <a href="https://note.com/k_yamauchi" class="menu-item">Home</a>
+            </div>
+                            <div class="menu-items">
+                            <a href="https://tsukurue.com/en/" class="menu-item">Language: English</a>
+                                                            </div>
+        </div>
+        </div>
+    </div>
+    <!-- Menu Overlay -->
+    <div id="menu-overlay" class="menu-overlay"></div>
+    <div id="layer-dialog-overlay" class="layer-dialog-overlay" style="display:none;"></div>
+    <!-- Map Layer Dialog -->
+    <div id="layer-dialog" class="layer-dialog" style="display:none;">
+        <div class="layer-dialog-header">
+            <span>レイヤー</span>
+            <button id="layer-dialog-close" class="close-btn">×</button>
+        </div>
+        <ul class="layer-dialog-grid">
+            <li class="layer-item" data-style="https://tiles.openfreemap.org/styles/bright">
+                <div class="layer-thumb">
+                    <img src="assets/icons/layer_bright.png" alt="Bright">
+                </div>
+                <div class="layer-label">Bright</div>
+            </li>
+            <li class="layer-item" data-style="https://tiles.openfreemap.org/styles/positron">
+                <div class="layer-thumb">
+                    <img src="assets/icons/layer_positron.png" alt="Positron">
+                </div>
+                <div class="layer-label">Positron</div>
+            </li>
+            <li class="layer-item" data-style="https://tiles.openfreemap.org/styles/liberty">
+                <div class="layer-thumb">
+                    <img src="assets/icons/layer_liberty.png" alt="Liberty">
+                </div>
+                <div class="layer-label">Liberty</div>
+            </li>
+        </ul>
+    </div>
+<script src="assets/vendor/maplibre-gl-3.6.2/maplibre-gl.js"></script>
+<script src="assets/vendor/swiper-11.2.10/swiper-bundle.min.js"></script>
+<script src="assets/vendor/glightbox-3.3.1/glightbox.min.js"></script>
+<script src="assets/js/spots.js"></script>
+<script src="assets/js/shuffle.js"></script>
+<script src="assets/js/map.js"></script>
+</body>
+</html>
