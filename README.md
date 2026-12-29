@@ -2,6 +2,10 @@
 
 写真スポットを地図で紹介する静的サイトです。ビルドは不要で、このフォルダをそのまま公開できます。
 
+公開ページ: https://potatowithbutter1987.github.io/lisbon-photo-spot/
+
+`main` にプッシュすると、GitHub Pages に反映されます。
+
 ## 手元で見る
 
 ```bash
